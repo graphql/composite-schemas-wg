@@ -39,6 +39,7 @@ or
 To create the agenda files for a given month YYYY/MM, run the following command:
 
 ```
+# If you don't have `yarn`, run `corepack enable`, then:
 yarn && yarn gen-agenda YYYY MM
 ```
 
